@@ -1,0 +1,13 @@
+.about-eyebrow { letter-spacing: 0.11em; }
+.about-accent-text { color: var(--meo-accent); }
+.about-story-media { width: 100%; min-height: 21rem; aspect-ratio: 4 / 3; background: var(--bs-tertiary-bg); }
+.about-story-image { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: 100%; object-fit: cover; }
+.about-value-card, .about-fact-card { background: var(--bs-body-bg); transition: transform 180ms ease, box-shadow 180ms ease; }
+.about-value-card:hover, .about-fact-card:hover { transform: translateY(-0.18rem); box-shadow: var(--bs-box-shadow-sm); }
+.about-value-icon, .about-step-badge { width: 3rem; height: 3rem; color: var(--meo-accent); background: rgba(var(--meo-accent-rgb), 0.13); }
+.about-step-badge { width: 2.75rem; height: 2.75rem; font-size: 0.8rem; }
+.about-milestone::before { position: absolute; top: 2.75rem; bottom: 0; left: 1.36rem; width: 1px; content: ""; background: var(--bs-border-color); }
+.about-milestone:last-child::before { display: none; }
+.about-detail-image { width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 992px) { .about-story-media { min-height: 31rem; } }
+@media (prefers-reduced-motion: reduce) { .about-value-card:hover, .about-fact-card:hover { transform: none; } }
